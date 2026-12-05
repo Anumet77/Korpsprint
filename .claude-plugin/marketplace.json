@@ -1,0 +1,7 @@
+{
+  "name": "korpsprint",
+  "owner": { "name": "Anumet77" },
+  "plugins": [
+    { "name": "korpsnoter-print", "source": "./plugins/korpsnoter-print", "description": "Finn en korpsnote i Google Drive og lag print-lenke" }
+  ]
+}
