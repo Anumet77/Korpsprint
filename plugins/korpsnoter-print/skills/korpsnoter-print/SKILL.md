@@ -18,6 +18,8 @@ WEBAPP_URL?id=<Drive-fil-id>
 
 Siden kan bare vise **PDF-er** fra de to delte områdene nedenfor. Lag aldri lenker til andre filer.
 
+**Ikke prøv å åpne, hente eller teste lenka.** script.google.com er ofte blokkert fra Claudes sandkasse, og det trengs ikke. Lenka virker når fil-id-en er riktig. Bygg den, og lever meldingen.
+
 ### Samlefiler: velg bare de riktige sidene
 Noen PDF-er inneholder alle stemmene i én fil. Legg da til `&sider=` i lenka, så er bare de sidene valgt når mottakeren åpner den:
 
